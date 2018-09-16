@@ -17,6 +17,9 @@ A computer program that can interact with a human through a chat interface and i
 * 2006 -> IBM Watson won the show "Jeopardy" -> Quiz Show.
 * Closest alternative to chatbots -> Interactive Voice Response Systems (IVRS). Most organizations have a prerecorded voice-based tree of options to their customers. Callers navigate by pressing a number that sends a DTMF(Dual tone multi-frequency) tone that signals the IVRS to perform certain action.
 
+### 2016 -> Facebook -> Messenger platform - to develop and create Chatbots.
+* Google Allo -> Smart AI powered app learns from the messages and provides contextual options. Remainders, weather, etc;
+* Microsoft - Tay (Thinking About You) -> stayed less than 24 hours.
+#### Messaging apps have surpassed social networks. People are spending more time in messaging apps than elsewhere.
 
-
-
+##### Bot Channels -> Line , skype, we chat, telegram, etc, powered by AI Providers -> wit.ai, api.ai, motion.ai, chatfuel, IBM Watson.
