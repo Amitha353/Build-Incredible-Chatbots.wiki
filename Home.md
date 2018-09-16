@@ -23,3 +23,19 @@ A computer program that can interact with a human through a chat interface and i
 #### Messaging apps have surpassed social networks. People are spending more time in messaging apps than elsewhere.
 
 ##### Bot Channels -> Line , skype, we chat, telegram, etc, powered by AI Providers -> wit.ai, api.ai, motion.ai, chatfuel, IBM Watson.
+
+### Anatomy of a CHATBOT
+* Human -> think of a messga eto send.
+* Channel to interact -> messenger, wechat, skype, sms, etc;
+* Chatbot App -> Accepts the users message and starts a conversation session.
+* Parser -> process the message language (English) and convert it to structured data in order to consume. Mostly returns two elements.
+   * Intent - explains what the user wants.
+   * Actionable data - Information to get the response. (entities)
+   * Based on the action and intent a Third-party API can to used to fetch the data.
+* Responder -> Takes the data and produces human like output to the human.
+
+#### Parser
+Responsible to for accepting human input and transforming it into structured data.
+* "what is the weather like in new york?" - {intent: "weather", location: "New York"}
+* "where is the chinese restuarant?" - {intent: "restaurant", cuisine: "Chinese"}
+
