@@ -42,5 +42,6 @@ Responsible to for accepting human input and transforming it into structured dat
 ### This can be achieved in many ways:
 1 Pattern-matching - Based on rules hard-coded into the system. REGEX Pattern; (RIGID- Approach);
 2 Artificial Intelligence - Natural Language Processing - Machine Learning.
-#### Machine Learning - Algorithms that can be trained to define the rules required to extract entities. They are trained using a corpus/data-set, here the "intent" and "entities" are manually tagged in the corpus.  
+#### Machine Learning - Algorithms that can be trained to define the rules required to extract entities. They are trained using a corpus/data-set, here the "intent" and "entities" are manually tagged in the corpus.  (Supervised Machine Learning);
+* Response templates are created by Bot architects and it is relayed back through the bot channel to the user.
  
