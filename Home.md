@@ -34,7 +34,7 @@ A computer program that can interact with a human through a chat interface and i
    * Based on the action and intent a Third-party API can to used to fetch the data.
 * Responder -> Takes the data and produces human like output to the human.
 
-#### Parser
+### Parser
 Responsible to for accepting human input and transforming it into structured data.
 * "what is the weather like in new york?" - {intent: "weather", location: "New York"}
 * "where is the chinese restuarant?" - {intent: "restaurant", cuisine: "Chinese"}
