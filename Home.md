@@ -38,7 +38,8 @@ A computer program that can interact with a human through a chat interface and i
 Responsible to for accepting human input and transforming it into structured data.
 * "what is the weather like in new york?" - {intent: "weather", location: "New York"}
 * "where is the chinese restuarant?" - {intent: "restaurant", cuisine: "Chinese"}
-This can be achieved in many ways:
+
+### This can be achieved in many ways:
 1 Pattern-matching - Based on rules hard-coded into the system. REGEX Pattern; (RIGID- Approach);
 2 Artificial Intelligence - Natural Language Processing - Machine Learning.
 #### Machine Learning - Algorithms that can be trained to define the rules required to extract entities. They are trained using a corpus/data-set, here the "intent" and "entities" are manually tagged in the corpus.  
