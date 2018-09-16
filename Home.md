@@ -11,3 +11,12 @@ A computer program that can interact with a human through a chat interface and i
 ### A.L.I.C.E. -> Artificial Linguistic Internet Computer Entity - 1995
 * Inspired by ELIZA, employs pattern matching to process human input.
 * Introduced the Artificial Intelligence Markup Language (AIML).
+
+### Natural Language Processing
+* It drives most chatbots today. It is a subset of Artificial Intelligence today.
+* 2006 -> IBM Watson won the show "Jeopardy" -> Quiz Show.
+* Closest alternative to chatbots -> Interactive Voice Response Systems (IVRS). Most organizations have a prerecorded voice-based tree of options to their customers. Callers navigate by pressing a number that sends a DTMF(Dual tone multi-frequency) tone that signals the IVRS to perform certain action.
+
+
+
+
