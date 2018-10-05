@@ -22,3 +22,8 @@
     * Prebuilt Agent - These are pre-built, customizable agents that specialize in different areas of knowledge.
     * Small talk - Supports small talk in any field.(Try it out)
 
+### Understanding Intents
+
+* Bot Channel ----> API.ai NLU -----> Trigger an Intent -----> Entity Extraction --->
+* Action -----> Fulfilment(Optional) ------> Response ------> Bot Channel.
+
