@@ -8,9 +8,17 @@
 * NLP as a service provider.
 * SpeakToIt assistance (2011).
 * Acquired by Google (2016) - Dialog Flow.
-* Signup - [Dialogflow](https://dialogflow.com/);
+* Signup - [Dialogflow](https://dialogflow.com/).
 * Create an Agent - Api.ai application that handles all NLP processing for the chatbot.
 * Directed to Intents Page:
     * Intents - Actions the system needs to perform based on what the user has said.
          * Default fallback intent - executed when agent is unable to compute a suitable intent.
          * Default welcome intent - used when a default welcome message is to be sent.
+    * Entities - Pre-trained entries.
+    * Training - Helps map user messages to their correct entities.
+    * Integration - Can easily integrate with an front-end vendor - FB messenger, skype, slack, etc;
+    * Analytics - In-depth usage data, Adoption rate.
+    * Fulfilment - Connect bot to a webhook.
+    * Prebuilt Agent - These are pre-built, customizable agents that specialize in different areas of knowledge.
+    * Small talk - Supports small talk in any field.(Try it out)
+
