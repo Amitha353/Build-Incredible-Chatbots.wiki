@@ -27,3 +27,5 @@
 * Bot Channel ----> API.ai NLU -----> Trigger an Intent -----> Entity Extraction --->
 * Action -----> Fulfilment(Optional) ------> Response ------> Bot Channel.
 
+### Fixer.io
+* [Fixer](https://fixer.io/) - Current Foreign Exchange Rates.
