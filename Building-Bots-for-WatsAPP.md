@@ -26,4 +26,11 @@ Step 3: Twilio and Dialogflow Integration
 * Twilio - Programmable SMS Dashboard section -> right-top corner - show API Credentials.
 * Copy the credentials and paste it into the DialogflowTwilio integration form.
 * Start the form, this internally springs a nodejs app with the integration process built-in.
-* In the Dialog-floe Twilio-form copy the request url and paste it in twilio - programmable-sms -whatsapp - sandbox section section - "WHEN A MESSAGE COMES IN" - Save
+* In the Dialog-floe Twilio-form copy the request url and paste it in twilio - programmable-sms -whatsapp - sandbox section section - "WHEN A MESSAGE COMES IN" - Save.
+
+Step 4: Default Intents
+-------------------------
+* In Dialogflow - BotHRWorthy - Intent 
+     * Default Welcome Intent
+     * Default Fallback Intent
+
