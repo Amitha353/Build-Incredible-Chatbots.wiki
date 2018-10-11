@@ -108,4 +108,5 @@ Step 12: Google Sheets - A higher order function
 * Gain Access to the BotHRWorthy Sheets document.
 * Get to individual worksheets.
 * Read/Write/Search.
-
+* Create -Sheets/index.js -> store the parameters and write functions to extract it.
+* In dialogflow - create an Intent - "Get-Openings".
