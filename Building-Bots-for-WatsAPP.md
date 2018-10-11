@@ -34,3 +34,16 @@ Step 4: Default Intents
      * Default Welcome Intent
      * Default Fallback Intent
 
+Step 5: Service Account & Google Drive API
+--------------------------------------------
+* Google Sheets - Database.
+
+### Dialogflow <----> Webhook <----> Service Account <----> Google Sheets
+* Service Account Setup:
+    * Dialogflow -> Setting -> Service Account  (Dialog flow uses this to interact with Google Cloud Platform);
+    * Click and open the link in a new tab - Google Cloud Platform.
+    * IAM & admin section -> Service Account ---> Create Service Account
+    * Enter the service Account -> select role - owner -> download the JSON file -> Done.
+    * Search for Google Drive API - Enable it.
+
+
