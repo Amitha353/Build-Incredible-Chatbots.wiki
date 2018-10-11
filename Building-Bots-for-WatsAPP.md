@@ -88,4 +88,8 @@ Step 10: Setting the webhook
 * This command create a folder and certain files in it.
      * handler.js
      * serverless.yml - config file
-    
+* Lambda functions are built only for a certain period of time hence are advantageous.
+* make changes in serverless.yml file.
+* npm init, intall serverless-offline.
+* Type sls offline - inorder to bring the "webhook" locally - port 3000.
+* check the API in postman - POST - http://localhost:3000/bothrworthywebhook   - body (someKey, someData)  - send.
