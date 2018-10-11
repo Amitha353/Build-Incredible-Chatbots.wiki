@@ -70,3 +70,14 @@ Step 7: AWS Setup
 
 Step 8: The Serverless Framework
 ---------------------------------
+* In cmd - npm i -g serverless
+* sls --version
+
+Step 9: Securely Storing Secrets
+----------------------------------
+* AWS System Manager's Parameter Store - Secrets are stored encrypted at rest.
+* SSM Dashboard - AWS -> Services -> System Manager --> Parameter Store.
+* Creation of Parameters:
+   * In cmd -> aws ssm put-parameter --name "<>" --value "<>" --type SecureString
+     - Read -> aws ssm get-parameter --name "<>"
+
