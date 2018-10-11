@@ -81,3 +81,11 @@ Step 9: Securely Storing Secrets
    * In cmd -> aws ssm put-parameter --name "<>" --value "<>" --type SecureString
      - Read -> aws ssm get-parameter --name "<>"
 
+Step 10: Setting the webhook
+-----------------------------
+* In the folder - cmd - sls create --template aws-nodejs --path bothrworthywebhook.
+* This creates a ready-made boiler plate that deploys has a AWS lambda.
+* This command create a folder and certain files in it.
+     * handler.js
+     * serverless.yml - config file
+    
