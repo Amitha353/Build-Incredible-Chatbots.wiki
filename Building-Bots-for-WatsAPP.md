@@ -1,7 +1,8 @@
 Application Created - BotWorthy HR
-* BotWorth <-----> (Recruitment Questions) <-----> watsapp
+------------------------------------
+### BotWorth <-----> (Recruitment Questions) <-----> watsapp
 
-* Google Sheets <----> Webhooks on AWS Lambda <---> Dialog Flow <---> twilio <----> watsapp.
+### Google Sheets <----> Webhooks on AWS Lambda <---> Dialog Flow <---> twilio <----> watsapp.
 
 Step 1: Create Agent in DialogFlow
 ----------------------------------
@@ -46,4 +47,8 @@ Step 5: Service Account & Google Drive API
     * Enter the service Account -> select role - owner -> download the JSON file -> Done.
     * Search for Google Drive API - Enable it.
 
+Step 6: Google Sheets & Permission
+-----------------------------------
+* [Google Drive](https://www.google.com/drive) - signin.
+* New - Google sheets - blank spreadsheets - create two tabs.
 
