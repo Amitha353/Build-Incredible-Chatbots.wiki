@@ -50,5 +50,8 @@ Step 5: Service Account & Google Drive API
 Step 6: Google Sheets & Permission
 -----------------------------------
 * [Google Drive](https://www.google.com/drive) - signin.
-* New - Google sheets - blank spreadsheets - create two tabs.
+* New - Google sheets - blank spreadsheets - create two tabs - Jobs, Applications.
+* [Google Cloud Platform](https://console.cloud.google.com/iam-admin/serviceaccounts/details/106301489166469092675?project=bothrworthybot) - left top corner - IAM & admin -> Service account - Email.
+* Google Sheet -> Share button - paste the email id --> edit -> send.
+
 
