@@ -110,3 +110,8 @@ Step 12: Google Sheets - A higher order function
 * Read/Write/Search.
 * Create -Sheets/index.js -> store the parameters and write functions to extract it.
 * In dialogflow - create an Intent - "Get-Openings".
+
+Step 13: Handling Get-Openings
+--------------------------------
+* Code to handle the get-opening api from dialog-flow.
+* Run ngrok - webhook
