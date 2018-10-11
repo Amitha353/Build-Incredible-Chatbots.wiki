@@ -54,4 +54,10 @@ Step 6: Google Sheets & Permission
 * [Google Cloud Platform](https://console.cloud.google.com/iam-admin/serviceaccounts/details/106301489166469092675?project=bothrworthybot) - left top corner - IAM & admin -> Service account - Email.
 * Google Sheet -> Share button - paste the email id --> edit -> send.
 
-
+Step 7: AWS Setup
+------------------
+* AWS Lambda - Function as a Service - deploy functions without worrying about scaling or the underlying server setup.
+#### Outside  ----Incoming Requests------> API Gateway ---------------------------->  AWS Lambda
+#### Outside  <------Response------------- API Gateway <----------------------------  AWS Lambda
+* Serveless movement - decouple large application into small manageable components.
+#### Serverless framework - configure and deploy the webhook.
