@@ -93,3 +93,10 @@ Step 10: Setting the webhook
 * npm init, intall serverless-offline.
 * Type sls offline - inorder to bring the "webhook" locally - port 3000.
 * check the API in postman - POST - http://localhost:3000/bothrworthywebhook   - body (someKey, someData)  - send.
+
+Step 11: IAM Policy for accessing Secrets
+------------------------------------------
+* AWS Lambda function must be able to interact with SSM Store.
+* IAM policy - permit permissions, read parameters, etc.
+* Get parameters from AWS, region is also required.
+* Make changes to serverless.yml - ass roles, regioncodes.
