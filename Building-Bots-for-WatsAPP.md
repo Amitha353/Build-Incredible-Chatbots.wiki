@@ -100,3 +100,12 @@ Step 11: IAM Policy for accessing Secrets
 * IAM policy - permit permissions, read parameters, etc.
 * Get parameters from AWS, region is also required.
 * Make changes to serverless.yml - ass roles, regioncodes.
+
+Step 12: Google Sheets - A higher order function
+-------------------------------------------------
+* Require the Accounts Private Key and Client e-mail.
+* Use service account to gain access to the sheets API.
+* Gain Access to the BotHRWorthy Sheets document.
+* Get to individual worksheets.
+* Read/Write/Search.
+
