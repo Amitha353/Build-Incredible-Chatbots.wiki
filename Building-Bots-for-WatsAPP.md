@@ -61,3 +61,12 @@ Step 7: AWS Setup
 #### Outside  <------Response------------- API Gateway <----------------------------  AWS Lambda
 * Serveless movement - decouple large application into small manageable components.
 #### Serverless framework - configure and deploy the webhook.
+* Download AWS CLI - windows download installer.
+* Enable secure access to aws account.
+   * The CLI use special access key id and a secret key id to talk to the AWS account. The serverless framework also uses the function to deploy on AWS lambda.
+   * Services - IAM (Identity Access & Management)- Users Create a new users, attach the policies - AdministrativeAccess.
+   * Store the Access Key and Password.
+   * In windows explored - folder - cmd - aws configure - paste the Access Key, Password, etc.
+
+Step 8: The Serverless Framework
+---------------------------------
