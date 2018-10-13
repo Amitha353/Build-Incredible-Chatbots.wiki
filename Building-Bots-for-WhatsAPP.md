@@ -117,3 +117,8 @@ Step 13: Handling Get-Openings
 * Run ngrok - webhook
 * The webhook from ngrok in integrated into dialogflow -> fullfillment --> http:...../bothrworthywebhook.
 * Save changes and test setup.
+
+Step 14: The Apply & Status Intent
+-----------------------------------
+* Intent (Apply) ---| What is the job code that you wish to apply for? Are you above 18? Do you have cs degree? /work ex? relocate to san francisco? | ---- AWS Lambda function.
+* Create an intent "Apply" - Dialogflow and an entity termed "Yaynay".
