@@ -35,4 +35,5 @@ Application Structure
 ---------------------
 #### Interactive Terminal interface (cmd) ---> Patter Matcher --[--> Regex Pattern Dictionarry -->]--Entity Extractor ---> Yahoo weather API ---> Response Parser --[--> Sentence Formation Helper Dictionary -->] --> CMD.
 
-
+##### Pre-Requisite - Nodejs - Runtime environment that uses Javascript to build server-side applications.
+* Create a folder -> npm init - initialize a project - package.json file.
