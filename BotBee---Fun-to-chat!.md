@@ -14,3 +14,14 @@
 * Choose a template (Blank), rename and create a Chatbot.
 * Connect it to Facebook Page.
 * Create a Facebook page -> (Name / website) or choose an existing page.
+
+#### Chatfuel Training
+* Build - set the default welcome and fallback messages.
+* Setup AI - Steup the rules provided in the PDF.
+* Then test the bot -> Facebook - edit the button - Test button and chat with the bot.
+
+### Summary
+* Used chatfuel for building the bot and used Facebook Messenger as the platform.
+* Users chat on the messenger, which then relays the messages to Chatfuel which responds back.
+* Chatfuwl uses Natural Language Processing to map messages to appropriate replies.
+
