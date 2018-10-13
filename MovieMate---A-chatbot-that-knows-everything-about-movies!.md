@@ -26,3 +26,11 @@ wit.ai
 * Built-in NLP automatically parse messages into fundamental entities.
    * Hi, I'll meet you tomorrow at 10 am.
    * entities:{ greetings: [{confidence: 0.9689, value: true}], datetime: [{confidence: 0.9509, value: 'Sun...}]}
+
+#### wit.ai <---> Built-in NLP <---> FB Messenger (Query) <---> Nodejs chatbot App -> entities.
+
+* developers.facebook App - built-in NLP section - Turn it on.
+* wit.ai - settings - server access token - copy.
+* Back in developers.facebook App ---> built-in NLP section 
+    * select the page.
+    * Paste Wit Token - save.
