@@ -93,3 +93,14 @@ Bot on Facebook Messenger
         - messenger - settings - [webhook] 
         - select the page.
         - unsubscribe and then subscribe it.
+
+### Making an APP public on Facebook / Approval Process
+* URL -> Facebook.developers.com
+* App Review :
+    - Face developers page 
+    - Messenger - settings - bottom part - review.
+    - Click on Add to submission - show the required actions.
+    - privacy policy - [iubenda](https://www.iubenda.com/en/).
+    - provide examples and complete the approval process.
+    - On approval, click the slide -> turn on the chat bot and make it publically available.
+* Tester - add ppl to test the chatbot.
