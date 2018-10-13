@@ -11,3 +11,22 @@
          * City :: New York | Weather :: Rain | Time :: Tomorrow.
 
 #### Input (Intent / Entities) -> Intent Processor ---> Weather ---> [Weather API] ---> Weather --> Response Parse --> Response (Yes, there will be rain in New York tomorrow.)
+
+#### Command Line Bot / Terminal Bot
+* Expected output
+> `Hi`
+* `Hi to you too!`
+> `what is the weather like in bangalore`
+*  `Let me check...`
+* `Right now, it is partly cloudy in Bengaluru, India. It is quite warm at 29 degrees Celsius.`
+> `what is it like in new york`
+* `Let me check...`
+* `Right now, it is cloudy in New York, United States. It is pretty cold at 10 degrees Celsius.`
+> `will it rain in tokyo tomorrow`
+* `Let me check...`
+* Yes, there will be Rain tomorrow in Tokyo, Japan
+> `will it rain in moscow day after tomorrow`
+* `Let me check...`
+* `No, it will be Sunny day after tomorrow in Moscow, Russia`
+> `bye`
+* `Have a great day!`
