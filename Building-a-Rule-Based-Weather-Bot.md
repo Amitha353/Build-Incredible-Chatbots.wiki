@@ -37,3 +37,11 @@ Application Structure
 
 ##### Pre-Requisite - Nodejs - Runtime environment that uses Javascript to build server-side applications.
 * Create a folder -> npm init - initialize a project - package.json file.
+
+#### RegEX - Regular Expression
+* `Requires 2 forward slashes - /  /;`
+* `pattern - /colou?rs?/ (/ - optional)`
+* `optionalflages - /colou?rs?/ig`
+   * i - ignore case, g - global;
+
+
