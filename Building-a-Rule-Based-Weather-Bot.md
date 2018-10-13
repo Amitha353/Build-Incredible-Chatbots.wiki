@@ -13,7 +13,7 @@
 #### Input (Intent / Entities) -> Intent Processor ---> Weather ---> [Weather API] ---> Weather --> Response Parse --> Response (Yes, there will be rain in New York tomorrow.)
 
 #### Command Line Bot / Terminal Bot
-* Expected output
+* Expected output - node app.js (vanillaChatbot code);
 > `Hi`
 * `Hi to you too!`
 > `what is the weather like in bangalore`
@@ -30,3 +30,9 @@
 * `No, it will be Sunny day after tomorrow in Moscow, Russia`
 > `bye`
 * `Have a great day!`
+
+Application Structure
+---------------------
+#### Interactive Terminal interface (cmd) ---> Patter Matcher --[--> Regex Pattern Dictionarry -->]--Entity Extractor ---> Yahoo weather API ---> Response Parser --[--> Sentence Formation Helper Dictionary -->] --> CMD.
+
+
