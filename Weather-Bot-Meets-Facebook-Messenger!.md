@@ -48,3 +48,49 @@ Bot on Facebook Messenger
     * Subscription Fields - messages.
     * verify -> main page - complete.
     * cmd -> nodemon - "webhook registered".
+
+### Verifying and Validating Payload
+* Messenger --[POST]------------>(FBeamer) Chatbot.
+* FBeamer must verify the payload signature.
+* The Message
+    * Header | x-hub signature.
+    * SHA1 equivalent of the payload with the APP Secret as Key.
+    * If we take the payload data and generate a SHA1 equivalent using the APP secret that facebook provides it must be the same as X-Hub-Signature.
+* App Secret - facebook.developer.com -> APP -> Settings -> Basic -> App Secret.
+* Signature of the request header must match the hash of the app secret.
+
+### Incoming Message
+* Write the code.
+* In developers facebook app - Webhooks -> select the Page - Subscribe.
+
+### Deploying in Heroku Cloud
+* URL -> [Heroku](https://dashboard.heroku.com/login);
+* Create a free account -> go to the dashboard.
+* Install the Heroku CLI for windows.
+* URL -> https://devcenter.heroku.com/articles/heroku-cli
+* While Deploying on Heroku
+    - package.json file -> remove the main key, mention the exact node version.
+    - invoke the start, engine -> node engine.
+    - delete app.js file as it not necesary.
+    - create .gitignore file.
+        - node_modules
+        - config/development.json
+    - Ensure to have git install.
+        - In cmd -> git init 
+* Login in to the heroku account from the cmd
+    - heroku login 
+    - email id, password
+    - git add , git commit, git push heroku master
+* Heroku offers cloud computing 
+    - heroku create
+    - an app is created and a https link is also provided.
+    - In the facebook developers page -> Webhooks
+        - Edit Subsciption -> the https link, verify token.
+* Back to the Heroku Dashborad -> settings
+    - reveal config var -> define the key values.
+* Test the chatbot of Facebook.
+    - In case it doesn't work.
+        - messenger - settings - [webhook] 
+        - select the page.
+        - unsubscribe and then subscribe it.
+
