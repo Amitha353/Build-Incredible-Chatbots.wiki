@@ -34,3 +34,29 @@ wit.ai
 * Back in developers.facebook App ---> built-in NLP section 
     * select the page.
     * Paste Wit Token - save.
+
+### Extracting Entities
+#### FB Messenger <---> FBeamer <--> Extract entity values <---> getMoviesData --(The MOVIE DB) -- getDirector() ---> createResponse --> FBeamer <--> FBMessenger
+
+### Movie Database Application
+* [themoviedb](https://www.themoviedb.org)
+* Sign up and login.
+* Profile -> Settings -> API
+* Generate the API Key -> by providing basic Info.
+* Insert the generated key in the (tmdb) config/development.json file.
+
+### Understanding the Movie API
+* [Developers - themoviedb](https://developers.themoviedb.org)
+* For movies -> Search -> Search movies
+* GET / search/movie
+    - Try it out tab
+        - Variables: api.key -> insert the tmdb key generated previously.
+        - Query String - Query - (Movie Name)
+        - Send Request.
+* GET /movie/{movie_id}/credits
+
+### Summary
+* Built a simple Q&A chatbot.
+* Understood NLP helps build smarter chatbots.
+* Introduced to Wit.ai.
+* Used Movie DB to fetch movie related information.
