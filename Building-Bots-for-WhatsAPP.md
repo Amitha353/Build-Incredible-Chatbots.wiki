@@ -122,3 +122,12 @@ Step 14: The Apply & Status Intent
 -----------------------------------
 * Intent (Apply) ---| What is the job code that you wish to apply for? Are you above 18? Do you have cs degree? /work ex? relocate to san francisco? | ---- AWS Lambda function.
 * Create an intent "Apply" - Dialogflow and an entity termed "Yaynay".
+
+Step 15: Deploying the webhook on AWS Lambda
+---------------------------------------------
+* The serverless framework -- creates a JSON Document - "CloudFormation Template" (Code & Assets) - resources required to deploy it on the AWS platform.
+* It then packages the code and deploys into an Amazon S3 bucket.
+* S3 - Simple Storage Service - stores files of all kind.
+* Thereafter it is deployed on AWS Lambda.
+
+#### Serverless Framework ----> CloudFormation Template -(code&Assets)--------> Amazon S3 -------> AWS Lambda
