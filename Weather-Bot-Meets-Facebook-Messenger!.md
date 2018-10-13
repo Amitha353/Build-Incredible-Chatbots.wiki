@@ -67,7 +67,7 @@ Bot on Facebook Messenger
 * URL -> [Heroku](https://dashboard.heroku.com/login);
 * Create a free account -> go to the dashboard.
 * Install the Heroku CLI for windows.
-* URL -> https://devcenter.heroku.com/articles/heroku-cli
+* URL -> [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 * While Deploying on Heroku
     - package.json file -> remove the main key, mention the exact node version.
     - invoke the start, engine -> node engine.
@@ -93,4 +93,3 @@ Bot on Facebook Messenger
         - messenger - settings - [webhook] 
         - select the page.
         - unsubscribe and then subscribe it.
-
