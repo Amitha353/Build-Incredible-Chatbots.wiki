@@ -24,7 +24,7 @@
 * `Right now, it is cloudy in New York, United States. It is pretty cold at 10 degrees Celsius.`
 > `will it rain in tokyo tomorrow`
 * `Let me check...`
-* Yes, there will be Rain tomorrow in Tokyo, Japan
+* `Yes, there will be Rain tomorrow in Tokyo, Japan`
 > `will it rain in moscow day after tomorrow`
 * `Let me check...`
 * `No, it will be Sunny day after tomorrow in Moscow, Russia`
