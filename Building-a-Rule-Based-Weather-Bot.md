@@ -78,3 +78,11 @@ Response Parser
     * Mostly Sunny --- conditionText(Yahoo)
     * tomorrow --- extracted from user input <time>
     * New York --- location.city
+
+Summary
+-------
+* A simple rules based chatbot.
+* Terminal Based.
+* Used regular expression.
+* Partially scalable.
+* Allowed for creation of intents and extraction of entities.
