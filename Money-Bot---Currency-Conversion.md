@@ -29,3 +29,28 @@
 
 ### Fixer.io
 * [Fixer](https://fixer.io/) - Current Foreign Exchange Rates.
+* Fetch currency Rates.
+
+### Integration with Skype
+* Dialogflow <----> Nodejs App <----> Skype
+
+* Deploy the App Heroku
+* Reconfigure the fulfilment URL in Dialogflow to point it to Heroku.
+
+* In DialogFlow - Integration Page.
+   * Agent Page - Publish.
+   * Skype set-up - follow the steps.
+   * Require a Microsoft account - signin.
+   * Save and Paste the Secrets.
+
+### Integration with Facebook Messenger
+* In DialogFlow - Integration Page.
+   * Agent Page - Publish.
+   * Facebook - paste the secrets and in the develpers.facebook app as well.
+
+### Summary
+* Dialogflow is used to build the bot.
+* Trained NLP System on user expressions.
+* Created custom entities.
+* Built webhook to work with fulfillment  feature on Dialogflow.
+* Integrated the bot with Skype, Facebook Messenger.
