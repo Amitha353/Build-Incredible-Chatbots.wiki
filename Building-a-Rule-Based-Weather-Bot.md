@@ -43,5 +43,13 @@ Application Structure
 * `pattern - /colou?rs?/ (/ - optional)`
 * `optionalflages - /colou?rs?/ig`
    * i - ignore case, g - global;
-
+* [RegExr](https://regexr.com/) - Test Regex expressions.
+   * `?- optional - colors, colou?rs, colou?rs?,`
+   * `\b- word boundaries the, \bthe\b (\b - word boundaries)`
+   * `\w- word selection - ad\w - select all words that are ad.`
+   * `\w+ - word selection from the pattern.`
+   * `() -match group - \b(cold|hot|winter)\b`
+   * `pincode - \b\d{3}\s?\d{3}\b - \d - digits. {} - n quantifier. \s - whitespace - 160 061`
+   * `emailid - \b[a-z0-9\_\-\.]+\@[a-z0-9]+\.[a-z\.]{2,24}\b`
+#### XRegExp - node Module   
 
