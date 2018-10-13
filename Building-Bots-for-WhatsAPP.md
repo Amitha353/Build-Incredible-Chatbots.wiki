@@ -131,3 +131,9 @@ Step 15: Deploying the webhook on AWS Lambda
 * Thereafter it is deployed on AWS Lambda.
 
 #### Serverless Framework ----> CloudFormation Template -(code&Assets)--------> Amazon S3 -------> AWS Lambda
+
+* cmd -> sls deploy.
+* Obtain - Endpoint URL to Lambda function.
+* Copy the url -> into Dialogflows fulfillment webhook -> Save.
+* Test the changes with Whatsapp.
+
