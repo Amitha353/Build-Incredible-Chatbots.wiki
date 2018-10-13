@@ -23,5 +23,5 @@
 ### Summary
 * Used chatfuel for building the bot and used Facebook Messenger as the platform.
 * Users chat on the messenger, which then relays the messages to Chatfuel which responds back.
-* Chatfuwl uses Natural Language Processing to map messages to appropriate replies.
+* Chatfuel uses Natural Language Processing to map messages to appropriate replies.
 
