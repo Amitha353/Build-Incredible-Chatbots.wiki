@@ -115,3 +115,5 @@ Step 13: Handling Get-Openings
 --------------------------------
 * Code to handle the get-opening api from dialog-flow.
 * Run ngrok - webhook
+* The webhook from ngrok in integrated into dialogflow -> fullfillment --> http:...../bothrworthywebhook.
+* Save changes and test setup.
