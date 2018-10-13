@@ -21,6 +21,8 @@ Step 2: The Whatsapp Sandbox
 
 Step 3: Twilio and Dialogflow Integration
 ------------------------------------------
+* Twilio offers a unified messaging API for Whatsapp and several other channels/platforms.
+
 * WhatsApp Business API + twilio   ------------------  Dialogflow
 
 * DialogFlow - Integrations - Twilio(Text Messaging) - Require Authentication Code.
