@@ -53,3 +53,18 @@ Application Structure
    * `emailid - \b[a-z0-9\_\-\.]+\@[a-z0-9]+\.[a-z\.]{2,24}\b`
 #### XRegExp - node Module   
 
+Weather API
+-----------
+* [Yahoo Weather API](https://developer.yahoo.com/weather/?guccounter=1)
+* Requires - YQL - Yahoo! Query Language - An SQL like syntax that is used to interact with Yahoo! Weather API.
+     1. Get WOEID for the location. (WOEID - Where on Earth ID),
+           * select woeid from geo.places(1) where text = "New York"
+     2. Query the weather.forecast service 
+           * select * from weather.forecast where woeid in (select woeid from geo.places(1) where text = "New York")
+     3. Parse the JSON response
+
+#### [Dictionary File](https://drive.google.com/file/d/0B1wQEcca0ZaITDhTako5V0E3ZDA/view)
+
+Pattern Matcher
+----------------
+* [weather] (hot|cold|rain|summer) in [location] ([a-z]+[a-z]+?) [time] (day after tomorrow | tomorrow | today).
