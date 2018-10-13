@@ -68,3 +68,13 @@ Weather API
 Pattern Matcher
 ----------------
 * [weather] (hot|cold|rain|summer) in [location] ([a-z]+[a-z]+?) [time] (day after tomorrow | tomorrow | today).
+
+Response Parser
+---------------
+* Yes/No , getPrefix(ConditionCode, "futture" /"Present"), conditionText(Yahoo), extracted from user input <time>, in , location.city
+* No, it will be Mostly Sunny tomorrow in NewYork.
+    * No   --- Yes or Now
+    * it will be  ---- getPrefix(ConditionCode, "futture" /"Present")
+    * Mostly Sunny --- conditionText(Yahoo)
+    * tomorrow --- extracted from user input <time>
+    * New York --- location.city
