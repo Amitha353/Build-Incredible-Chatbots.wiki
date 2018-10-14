@@ -45,3 +45,4 @@ Responsible to for accepting human input and transforming it into structured dat
 #### Machine Learning - Algorithms that can be trained to define the rules required to extract entities. They are trained using a corpus/data-set, here the "intent" and "entities" are manually tagged in the corpus.  (Supervised Machine Learning);
 * Response templates are created by Bot architects and it is relayed back through the bot channel to the user.
  
+### [Certificate](https://github.com/Amitha353/Build-Incredible-Chatbots/blob/Whatsapp_HR_Chatbot/certificate.jpg)
